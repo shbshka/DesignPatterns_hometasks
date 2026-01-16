@@ -18,7 +18,7 @@ namespace Patterns.Facade
             _apps.Add(new BridgeDemo(recipients, "https://google.com"));
 
             _apps.Add(new CompositeDemo());
-            _apps.Add(new DecoratorDemo(new ConcretePlayer("Steve")));
+            _apps.Add(new DecoratorDemo(new ConcretePlayer("Player")));
 
             var unitData = new (string type, int x, int y)[]
             {

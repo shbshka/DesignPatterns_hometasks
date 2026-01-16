@@ -1,4 +1,4 @@
-﻿namespace CreationalPatterns.Singletone
+﻿namespace CreationalPatterns.Singleton
 {
     public sealed class BasicDatabaseConnection
     {

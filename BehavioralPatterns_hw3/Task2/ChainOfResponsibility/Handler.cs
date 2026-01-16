@@ -6,7 +6,7 @@
 
         public Handler SetNext(Handler handler)
         {
-            _nextHandler = handler;
+            _nextHandler = handler ?? throw new ArgumentNullException(nameof(handler));
             return handler;
         }
 

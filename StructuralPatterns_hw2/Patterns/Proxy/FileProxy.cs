@@ -20,7 +20,7 @@
             }
             else
             {
-                Console.WriteLine("Acess denied, no cats today.");
+                Console.WriteLine("Access denied.");
             }
         }
     }

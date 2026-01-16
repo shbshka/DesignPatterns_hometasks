@@ -63,7 +63,7 @@ namespace Driver_Code
 
             foreach (var user in users)
             {
-                Console.WriteLine($"\nAcces requested: Name={user.Name}, Role={user.Role}");
+                Console.WriteLine($"\nAccess requested: Name={user.Name}, Role={user.Role}");
                 authenticator.Handle(user);
             }
 

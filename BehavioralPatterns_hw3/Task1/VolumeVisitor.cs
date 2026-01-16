@@ -17,7 +17,7 @@
 
         public void Visit(Sphere sphere)
         {
-            Volume = 4 / 3 * Math.PI * sphere.R * sphere.R;
+            Volume = (4.0 / 3.0) * Math.PI * Math.Pow(sphere.R, 3);
         }
 
         public void Visit(Torus torus)

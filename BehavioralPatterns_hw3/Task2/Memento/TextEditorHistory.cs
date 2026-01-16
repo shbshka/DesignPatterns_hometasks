@@ -20,7 +20,7 @@
 
         public void Undo()
         {
-            if (_states.Count == 0)
+            if (_states.Count <= 1)
             {
                 return;
             }

@@ -2,7 +2,7 @@
 {
     public class Cart : IIterableCart
     {
-        private List<string> _products = [];
+        private readonly List<string> _products = [];
 
         public List<string> Products { get { return _products; } }
 
@@ -13,6 +13,11 @@
 
         public string Pop()
         {
+            if (Products.Count < 1)
+            {
+                throw new InvalidOperationException("Cannot get product from empty cart");
+            }
+
             var removed = _products[^1];
             _products.Remove(removed);
             return removed;

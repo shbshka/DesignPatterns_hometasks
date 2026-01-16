@@ -6,12 +6,7 @@ namespace Patterns.Applications
     {
         public void Run()
         {
-            var lockedFile = new LockedFile("""
-                       |\      _,,,---,,_
-                ZZZzz /,`.-'`'    -.  ;-;;,_
-                     |,4-  ) )-,_. ,\ (  `'-'
-                    '---''(_/--'  `-'\_)  
-                """);
+            var lockedFile = new LockedFile("Locked file content");
             var admin = new FileProxy(lockedFile, "Admin");
             var you = new FileProxy(lockedFile, "User");
 

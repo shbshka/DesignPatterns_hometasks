@@ -2,12 +2,12 @@
 {
     public class ConcreteProductIterator : IProductIterator<string>
     {
-        private Cart _cart;
+        private readonly Cart _cart;
         private int _index;
 
         public ConcreteProductIterator(Cart cart)
         {
-            ArgumentNullException.ThrowIfNull(nameof(cart));
+            ArgumentNullException.ThrowIfNull(cart);
             _cart = cart;
         }
 

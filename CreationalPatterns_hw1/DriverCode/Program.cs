@@ -6,7 +6,7 @@ using CreationalPatterns.AbstractFactory;
 using CreationalPatterns.Builder;
 using CreationalPatterns.FactoryMethod;
 using CreationalPatterns.Prototype;
-using CreationalPatterns.Singletone;
+using CreationalPatterns.Singleton;
 
 static void CallAbstractFactory()
 {
@@ -103,12 +103,12 @@ static void ShowAllCars()
 
     var customCargo = new CargoBuilder()
         .SetBrand("Super Cargo Truck")
-        .SetLength(999999)
-        .SetWeight(999)
-        .SetMaxSpeed(999)
-        .SetTonnage(9999)
-        .SetTankVolume(100500)
-        .SetAxles(100)
+        .SetLength(10000)
+        .SetWeight(1000)
+        .SetMaxSpeed(100)
+        .SetTonnage(1000)
+        .SetTankVolume(1000)
+        .SetAxles(50)
         .Build();
     storage.Add(customCargo);
 

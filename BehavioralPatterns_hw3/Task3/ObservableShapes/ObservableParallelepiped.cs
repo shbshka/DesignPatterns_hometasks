@@ -58,7 +58,7 @@ namespace Task3.ObservableShapes
 
         public void Subscribe(IShapeObserver observer)
         {
-            ArgumentNullException.ThrowIfNull(nameof(observer));
+            ArgumentNullException.ThrowIfNull(observer);
             _observer = observer;
         }
 
